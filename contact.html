@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Zawom to order produce or ask about farming services.">
+  <title>Contact | Zawom</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="logo.svg" alt="" width="40" height="40"><span>Zawom</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services &amp; Produce</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>Contact us</h1>
+      <p>Order produce, request a quote or ask about our services.</p>
+    </section>
+
+    <section>
+      <div class="split">
+        <div>
+          <h2>Get in touch</h2>
+          <address class="card">
+            <strong>Zawom Farm</strong><br>
+            Isiakpu Nsukka, Enugu<br>
+            Phone: <a href="tel:+234 8069729778">+234 8069729778</a><br>
+            Email: <a href="mailto:azawom25@gmail.com">azawom25@gmail.com</a><br>
+            Hours: Monday to Saturday, 8am to 5pm
+          </address>
+        </div>
+<form id="contact-form" novalidate>
+  <h2>Message us</h2>
+  <label for="message">Your message</label>
+  <textarea id="message" name="message" rows="6"
+    placeholder="Tell us what you need"></textarea>
+  <p id="form-error" class="form-error" role="alert"></p>
+
+  <button type="button" id="wa-btn">Send on WhatsApp</button>
+  <button type="button" id="mail-btn">Send by Email</button>
+  <p class="note">Your app opens with your message ready. Tap Send there.</p>
+</form>
+
+<script>
+const WA_NUMBER = "2348069729778"; // country code + number, no + or spaces
+const EMAIL = "azawom25@gmail.com";
+const msg = document.getElementById("message");
+const err = document.getElementById("form-error");
+
+function getText() {
+  const t = msg.value.trim();
+  err.textContent = t ? "" : "Please type a message first.";
+  return t;
+}
+
+document.getElementById("wa-btn").onclick = () => {
+  const t = getText(); if (!t) return;
+  window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t)}`, "_blank");
+};
+
+document.getElementById("mail-btn").onclick = () => {
+  const t = getText(); if (!t) return;
+  location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("New enquiry")}&body=${encodeURIComponent(t)}`;
+};
+</script>
+        <!-- <form id="contact-form" novalidate>
+          <h2>Message us on WhatsApp</h2>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us what you need, e.g. 2 crates of tomatoes" required></textarea>
+          <p id="form-error" class="form-error" role="alert"></p>
+          <button type="submit">Send on WhatsApp</button>
+          <p class="note">WhatsApp opens with your message ready. Tap Send there.</p>
+        </form> -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Zawom</h3>
+        <p>Fresh produce and practical farming services for our community.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="services.html">Services &amp; Produce</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: +234 8069729778</p>
+        <p>Email: azawom25@gmail.com</p>
+        <p>Mon to Sat, 8am to 5pm</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Zawom. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

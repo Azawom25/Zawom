@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Farm produce available from Zawom and our farming services.">
+  <title>Services &amp; Produce | Zawom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="logo" href="index.html"><img src="logo.svg" alt="" width="40" height="40"><span>Zawom</span></a>
+
+    <!-- <a class="logo" href="index.html"><span aria-hidden="true">🌱</span> Zawom</a> -->
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" aria-current="page">Services &amp; Produce</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>Services and produce</h1>
+      <p>Everything we grow, and the help we offer farmers.</p>
+    </section>
+
+    <section>
+      <div class="split">
+        <img class="photo" src="produce.jpg.jpg.jpg" alt="Baskets of freshly picked Zawom produce">
+        <div>
+          <h2>Fresh from the farm</h2>
+          <p>Our produce is harvested close to delivery so it reaches you fresh. Availability changes with the seasons, so contact us to confirm stock and bulk prices.</p>
+          <a class="button" href="contact.html">Order now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <h2>Available produce</h2>
+      <label class="search-label" for="search">Search produce</label>
+      <input type="search" id="search" placeholder="Type e.g. tomato, maize, eggs">
+      <div class="table-wrap">
+        <table id="produce-table">
+          <thead>
+            <tr><th>Produce</th><th>Category</th><th>Unit</th><th>Availability</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Maize</td><td>Grains</td><td>50 kg bag</td><td>In stock</td></tr>
+            <tr><td>Beans</td><td>Grains</td><td>Kilogram</td><td>In stock</td></tr>
+            <tr><td>Cassava</td><td>Roots and tubers</td><td>Bag</td><td>In stock</td></tr>
+            <tr><td>Yam</td><td>Roots and tubers</td><td>Tuber</td><td>In stock</td></tr>
+            <tr><td>Plantain</td><td>Fruit</td><td>Bunch</td><td>In stock</td></tr>
+            <tr><td>Tomatoes</td><td>Vegetables</td><td>Crate</td><td>Limited</td></tr>
+            <tr><td>Peppers</td><td>Vegetables</td><td>Basket</td><td>In stock</td></tr>
+            <tr><td>Onions</td><td>Vegetables</td><td>Bag</td><td>In stock</td></tr>
+            <tr><td>Cabbage</td><td>Vegetables</td><td>Head</td><td>Limited</td></tr>
+            <tr><td>Eggs</td><td>Poultry</td><td>Tray of 30</td><td>In stock</td></tr>
+            <tr><td>Chicken</td><td>Poultry</td><td>Bird</td><td>Order ahead</td></tr>
+            <tr><td>Pineapples</td><td>Fruit</td><td>Piece</td><td>Coming soon</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="no-results" class="note" hidden>No produce matches your search.</p>
+    </section>
+
+    <section>
+      <h2>Farming services</h2>
+      <div class="grid">
+        <article class="card"><h3>Land preparation</h3><p>Ploughing, harrowing and ridging before planting season.</p></article>
+        <article class="card"><h3>Seedling supply</h3><p>Healthy vegetable and fruit seedlings ready to transplant.</p></article>
+        <article class="card"><h3>Farm advice</h3><p>Field visits on soil health, pests and crop planning.</p></article>
+        <article class="card"><h3>Harvest support</h3><p>Trained workers to help harvest and pack at the right time.</p></article>
+        <article class="card"><h3>Bulk supply</h3><p>Weekly deliveries for shops, schools and restaurants.</p></article>
+        <article class="card"><h3>Poultry support</h3><p>Guidance on housing, feeding and care for your birds.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Zawom</h3>
+        <p>Fresh produce and practical farming services for our community.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="services.html">Services &amp; Produce</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: +234 8069729778</p>
+        <p>Email: azawom25@gmail.com</p>
+        <p>Mon to Sat, 8am to 5pm</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Zawom. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
