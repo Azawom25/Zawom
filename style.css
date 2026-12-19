@@ -343,3 +343,33 @@ form button { margin-top: 1rem; align-self: flex-start; }
 .logo:hover img {
   transform: rotate(-8deg) scale(1.1);
 }
+/* For phone */
+@media (max-width: 768px) {
+  .site-header ul {
+    display: none !important;
+    flex-direction: column;
+    width: 100%;
+  }
+  .site-header ul.active {
+    display: flex !important;
+  }
+  .hamburger {
+    display: block !important;
+    cursor: pointer;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+  }
+}
+
+/* For laptop */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none !important;
+  }
+  .site-header ul {
+    display: flex !important;
+    flex-direction: row;
+  }
+}

@@ -8,10 +8,10 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header"><a class="logo" href="index.html"><img src="logo.svg" alt="" width="40" height="40"><span>Zawom</span></a>
-    <!-- <a class="logo" href="index.html"><span aria-hidden="true">🌱</span> Zawom</a> -->
-    <nav aria-label="Main">
-      <ul>
+   <header class="site-header"><a class="logo" href="index.html"><img src="logo.svg" alt="" width="40" height="40"><span>Zawom</span></a>
+      <nav aria-label="Main">
+  <button class="hamburger" onclick="toggleMenu()">☰</button>
+      <ul id="navLinks">
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="services.html">Services &amp; Produce</a></li>
@@ -89,5 +89,10 @@
   </footer>
 
   <script src="script.js"></script>
+<script>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
 </body>
 </html>
